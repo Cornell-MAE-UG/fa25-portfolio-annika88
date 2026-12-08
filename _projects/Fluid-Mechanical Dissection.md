@@ -8,24 +8,14 @@ image: /assets/images/spaceship-design.jpg
 
 We dissected a weed wacker, focusing on the fly wheel. Working with Gilda, Andrew, Audrey & James, we delve into the inner-workings of a weed wacker. 
 
-<div class="project-video">
-  <div class="ratio ratio-16x9">
-    <iframe
-      src="https://www.youtube.com/embed/pCkaQMz4lB4"
-      title="Fluid Mechanical Dissection"
-      allowfullscreen>
-    </iframe>
-  </div>
+## Fluid-Mechanical Dissection
+
+<div style="width:100%; margin:20px 0;">
+<iframe style="width:100%; aspect-ratio:16/9; border:0; border-radius:12px;" src="https://www.youtube.com/embed/pCkaQMz4lB4" title="Fluid Mechanical Dissection" allowfullscreen></iframe>
 </div>
 
+## Teardown
 
-<div class="project-video">
-  <div class="ratio ratio-16x9">
-    <iframe
-      src="https://www.youtube.com/embed/Db6in03HM60"
-      title="Fluid Mechanical teardown”
-      allowfullscreen>
-    </iframe>
-  </div>
+<div style="width:100%; margin:20px 0;">
+<iframe style="width:100%; aspect-ratio:16/9; border:0; border-radius:12px;" src="https://www.youtube.com/embed/Db6in03HM60" title="Fluid Mechanical Teardown" allowfullscreen></iframe>
 </div>
-
