@@ -1,21 +1,15 @@
 ---
 layout: project
-title: Fluid-Mechanical Dissection
-description: MAE 3230
+title: System Dynamics Project
+description: MAE 3260
 technologies: 
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/kettle_control.png
 ---
 
-We dissected a weed wacker, focusing on the fly wheel. Working with Gilda, Andrew, Audrey & James, we delve into the inner-workings of a weed wacker. 
+Working with Kate, Ari, and Sam, we studied the effectiveness of a PID controlled tea kettle versus an industry standard, closed-loop tea kettle. 
 
-## Fluid-Mechanical Dissection
+## Tea Kettle!
 
-<div style="width:100%; margin:20px 0;">
-<iframe style="width:100%; aspect-ratio:16/9; border:0; border-radius:12px;" src="https://www.youtube.com/embed/pCkaQMz4lB4" title="Fluid Mechanical Dissection" allowfullscreen></iframe>
-</div>
-
-## Teardown
-
-<div style="width:100%; margin:20px 0;">
-<iframe style="width:100%; aspect-ratio:16/9; border:0; border-radius:12px;" src="https://www.youtube.com/embed/Db6in03HM60" title="Fluid Mechanical Teardown" allowfullscreen></iframe>
-</div>
+<a href="{{ '/assets/MAE3260_FinalProject_Report.pdf' | relative_url }}" target="_blank" rel="noopener" style="display:inline-block; padding:12px 24px; background-color:#d4e3c3; color:#09212b; border-radius:8px; text-decoration:none; font-weight:bold;">
+View Full Project Report (PDF) ↗
+</a>
