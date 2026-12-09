@@ -2,7 +2,7 @@
 layout: project
 title: System Dynamics Project
 description: MAE 3260
-technologies: 
+technologies: MatLab
 image: /assets/images/kettle_control.png
 ---
 

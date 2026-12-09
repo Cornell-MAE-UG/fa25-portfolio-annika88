@@ -2,7 +2,7 @@
 layout: project
 title: Fluid-Mechanical Dissection
 description: MAE 3230
-technologies: 
+technologies: MatLab, 3D-Scanning Software, Capcut
 image: /assets/images/kirby_weedwacker.png
 ---
 
